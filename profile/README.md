@@ -18,16 +18,16 @@
 
 ### Flagship Project
 
-| Repository | Description | Live Dogfooding |
+| Repository | Description | Production Reference |
 |---|---|---|
-| [**`ai-guardkit`**](https://github.com/provenhuman/ai-guardkit) | Single-binary self-hosted Rust AI &amp; MCP Security Gateway: FoxIO JA4 TLS 1.3 + HTTP/2 fingerprinting, Dual-Channel Consent (AIPREF / TDMRep / Content Signals), RFC 9421 Web Bot Auth, Ed25519 Mandates, HTTP 402 / x402 monetization, OWASP MCP protection, PoW, streaming watermarking &amp; AI labyrinth. | [`provenhuman.fyi`](https://provenhuman.fyi) |
+| [**`ai-guardkit`**](https://github.com/provenhuman/ai-guardkit) | Single-binary self-hosted Rust AI &amp; MCP Security Gateway: FoxIO JA4 TLS 1.3 + HTTP/2 fingerprinting, ingress anti-smuggling, Dual-Channel Consent (AIPREF / TDMRep / Content Signals), RFC 9421 Web Bot Auth, Ed25519 Mandates, HTTP 402 / x402 monetization, OWASP MCP protection, PoW, streaming watermarking, AI labyrinth &amp; `guardkit doctor`. | [`provenhuman.fyi`](https://provenhuman.fyi) |
 
-### Try Breaking Our Live Perimeter
+### Production Reference Perimeter
 
-[`https://provenhuman.fyi`](https://provenhuman.fyi) runs live behind `ai-guardkit` (2 vCPU, ~12 MB RSS):
+[`https://provenhuman.fyi`](https://provenhuman.fyi) operates live behind `ai-guardkit` (~12–15 MB RSS):
 
 - **TLS / JA4 Inspector:** [`https://provenhuman.fyi/inspector`](https://provenhuman.fyi/inspector)
-- **Live Scenarios (Consent, Watermark, x402, MCP):** [`https://provenhuman.fyi/scenarios`](https://provenhuman.fyi/scenarios)
+- **Deployment Scenarios (Consent, Watermark, x402, MCP):** [`https://provenhuman.fyi/scenarios`](https://provenhuman.fyi/scenarios)
 - **Documentation:** [`https://provenhuman.fyi/docs`](https://provenhuman.fyi/docs)
 
 ### Responsible Disclosure
